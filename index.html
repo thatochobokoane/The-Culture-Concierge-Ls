@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25292b">
+  <meta name="description" content="Culture Concierge Services — personal property care, cultural experiences, visitor itineraries and private lifestyle operations in Lesotho.">
+  <title>Culture Concierge Services | Lesotho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --charcoal:#25292b; --cream:#f5f3ed; --white:#fffefa;
+      --blue:#244d73; --blue-deep:#183954;
+      --green:#47776a; --gold:#b99a58; --muted:#777b79;
+      --line:rgba(37,41,43,.16); --serif:Georgia,'Times New Roman',serif;
+      --sans:'DM Sans',sans-serif; --script:'Kaushan Script',cursive;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--charcoal);font-family:var(--sans);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .topline{height:4px;background:linear-gradient(90deg,var(--blue) 0 34%,var(--white) 34% 66%,var(--green) 66% 100%)}
+    header{position:sticky;top:0;z-index:20;background:rgba(245,243,237,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .navwrap{max-width:1180px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .mark{width:38px;height:38px;border:1px solid rgba(185,154,88,.55);display:grid;place-items:center;color:var(--blue);font-family:var(--serif);font-size:19px}
+    .brandname{font-family:var(--serif);font-size:15px;letter-spacing:.11em;line-height:1.25}
+    .brandname small{display:block;font:10px var(--sans);letter-spacing:.16em;color:var(--muted);margin-top:3px}
+    nav{display:flex;align-items:center;gap:22px;font-size:12px;letter-spacing:.04em}
+    nav a{padding:8px 0;border-bottom:1px solid transparent}
+    nav a:hover,nav a.active{border-color:var(--gold);color:var(--blue)}
+    .nav-cta{background:var(--blue);color:white;padding:10px 15px;border-radius:2px}
+    .menu-toggle{display:none;background:none;border:1px solid var(--line);padding:8px 11px;color:var(--charcoal)}
+    main{overflow:hidden}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;background:var(--charcoal);color:var(--cream);position:relative}
+    .hero-copy{padding:clamp(48px,8vw,112px) 7vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+    .eyebrow{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:#c8d2d5}
+    h1{font:clamp(43px,6vw,78px)/1.08 var(--serif);font-weight:400;max-width:650px;margin:24px 0 18px}
+    h1 em{font:clamp(38px,5.4vw,70px)/1.12 var(--script);font-style:normal;color:#d4c39a;display:block;margin-top:12px}
+    .hero-copy p{max-width:470px;color:#d9d9d2;font-size:15px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border:1px solid rgba(185,154,88,.6);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:.2s}
+    .btn.primary{background:var(--blue);border-color:var(--blue);color:white}
+    .btn:hover{background:rgba(185,154,88,.14);border-color:var(--gold);color:var(--charcoal)}
+    .hero-art{position:relative;min-height:540px;background:linear-gradient(145deg,#d9d8cf,#bfc8c4 55%,#8b9e9a);overflow:hidden}
+    .hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(37,41,43,.22),transparent 50%),radial-gradient(ellipse at 72% 25%,rgba(255,255,255,.65),transparent 35%)}
+    .art-panel{position:absolute;inset:9% 9% 9% 12%;border:1px solid rgba(255,255,255,.75);display:flex;flex-direction:column;justify-content:space-between;padding:30px;color:var(--charcoal)}
+    .flagline{display:flex;gap:5px;width:90px;height:5px}
+    .flagline i{display:block;flex:1}
+    .flagline i:nth-child(1){background:var(--blue)}.flagline i:nth-child(2){background:#f8f6ed}.flagline i:nth-child(3){background:var(--green)}
+    .art-quote{font:clamp(32px,4.1vw,55px)/1.15 var(--script);max-width:430px}
+    .art-caption{font-size:10px;letter-spacing:.2em;text-transform:uppercase;max-width:250px}
+    .art-stamp{position:absolute;right:8%;bottom:8%;width:105px;height:105px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center;font:12px Georgia,'Times New Roman',serif;letter-spacing:.08em;background:rgba(245,243,237,.72);transform:rotate(10deg)}
+    .hero-foot{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;padding:17px 5%;border-top:1px solid rgba(255,255,255,.16);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#d1d2cc}
+    .directory{max-width:1180px;margin:auto;padding:75px 5% 85px}
+    .section-intro{max-width:670px;margin-bottom:34px}
+    .kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);font-weight:700}
+    h2{font:clamp(32px,4vw,48px)/1.15 Georgia,'Times New Roman',serif;font-weight:400;margin:10px 0 14px}
+    .section-intro p{color:#5f6462;max-width:600px}
+    .directory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .dir-card{min-height:220px;padding:24px;background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;transition:.25s;position:relative}
+    .dir-card:after{content:"";height:3px;width:34px;background:rgba(185,154,88,.75);position:absolute;top:0;left:24px}
+    .dir-card:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:0 12px 28px rgba(25,45,58,.08)}
+    .dir-no{font:14px Georgia,'Times New Roman',serif;color:var(--green)}
+    .dir-card h3{font:23px/1.2 Georgia,'Times New Roman',serif;font-weight:400;margin:22px 0 8px}
+    .dir-card p{font-size:12px;color:#686d6a;margin:0}
+    .dir-link{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);margin-top:20px}
+    .content-section{scroll-margin-top:80px;padding:82px 5%}
+    .content-section:nth-of-type(even){background:var(--white)}
+    .inner{max-width:1050px;margin:auto}
+    .split{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:start}
+    .side-label{border-left:2px solid var(--gold);padding:6px 0 6px 18px;color:var(--blue);font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+    .copy h2{margin-top:0}
+    .copy p{color:#5e6462}
+    .copy h3{font:22px Georgia,'Times New Roman',serif;font-weight:400;margin:28px 0 8px}
+    .service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 30px;margin-top:28px}
+    .service-item{border-top:1px solid var(--line);padding-top:14px}
+    .service-item h4{font:18px Georgia,'Times New Roman',serif;font-weight:400;margin:0 0 6px}
+    .service-item p{font-size:13px;margin:0;color:#666c69}
+    .principles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+    .principle{padding:18px;background:var(--cream);border-top:2px solid var(--green)}
+    .principle strong{font:17px Georgia,'Times New Roman',serif;font-weight:400;display:block;margin-bottom:5px}
+    .principle span{font-size:12px;color:#666}
+    .deposit{margin-top:28px;padding:22px 24px;background:#edf0ec;border-left:3px solid var(--green)}
+    .deposit h3{margin:0 0 7px}
+    .contact{background:var(--blue-deep);color:white;padding:65px 5%}
+    .contact-inner{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{color:white;margin:8px 0}
+    .contact p{color:#d8e0e4;max-width:540px}
+    .contact .btn{color:white}
+    footer{background:var(--charcoal);color:#d5d7d1;padding:28px 5%;font-size:11px}
+    .footer-inner{max-width:1050px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .parent{color:#cbb98d;letter-spacing:.13em}
+    @media(max-width:900px){.directory-grid{grid-template-columns:repeat(2,1fr)}.principles{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.hero-art{min-height:430px}.hero-foot{flex-wrap:wrap}}
+    @media(max-width:680px){
+      .navwrap{padding:12px 5%}.menu-toggle{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:16px 5% 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:8px}nav.open{display:flex}nav a{padding:10px 0}
+      .hero-copy{padding:58px 7% 48px}.hero-art{min-height:370px}.art-panel{inset:7%;padding:20px}.hero-foot{font-size:9px}
+      .directory{padding:55px 5%}.directory-grid{gap:9px}.dir-card{min-height:205px;padding:17px}.dir-card h3{font-size:20px}
+      .content-section{padding:58px 6%}.split{grid-template-columns:1fr;gap:25px}.service-list{grid-template-columns:1fr}.principles{grid-template-columns:1fr 1fr}
+      .contact-inner{display:block}.contact .btn{margin-top:12px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="navwrap">
+    <a class="brand" href="#home" aria-label="Culture Concierge home">
+      <span class="mark">CC</span>
+      <span class="brandname">CULTURE CONCIERGE<small>SERVICES · LESOTHO</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav id="mainnav">
+      <a href="#about">About Us</a>
+      <a href="#cleaning">Cleaning Services</a>
+      <a href="#itineraries">Itinerary Planning</a>
+      <a href="#management">Private Lifestyle Management</a>
+      <a class="nav-cta" href="#contact">Enquire</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Poster-inspired interactive landing page: this is the website's home, not a separate poster file. -->
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow">Personal property · Culture · Hospitality · Lifestyle</div>
+      <h1>More than ever,<em>you need a trusted partner.</em></h1>
+      <p>From caring for your home to planning your time in Lesotho, Culture Concierge brings the details together so you can enjoy the things that matter.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#directory">Explore our services</a>
+        <a class="btn" href="https://wa.me/26663282408">Speak to our team</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Editorial artwork inspired by the Lesotho flag">
+      <div class="art-panel">
+        <div class="flagline" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="art-quote">Relax.<br>Explore.<br>Let us handle the rest.</div>
+        <div class="art-caption">A considered approach to home, hospitality and discovering Lesotho.</div>
+      </div>
+      <div class="art-stamp">CULTURE<br>CONCIERGE<br>LESOTHO</div>
+    </div>
+    <div class="hero-foot"><span>A service of ●●●UNINTERRUPTED</span><span>Personal property and care</span><span>Lesotho</span></div>
+  </section>
+
+  <section class="directory" id="directory">
+    <div class="section-intro">
+      <div class="kicker">The service directory</div>
+      <h2>One trusted point of coordination.</h2>
+      <p>Choose the support you need. Each service is tailored to the property, the people and the arrangements involved.</p>
+    </div>
+    <div class="directory-grid">
+      <a class="dir-card" href="#about"><span class="dir-no">01 / ABOUT</span><div><h3>Who We Are</h3><p>Our approach to care, service and economic participation.</p></div><span class="dir-link">Discover Culture Concierge →</span></a>
+      <a class="dir-card" href="#cleaning"><span class="dir-no">02 / PROPERTY</span><div><h3>Cleaning & Property Care</h3><p>Thoughtful care for homes, residences and guest spaces.</p></div><span class="dir-link">Explore cleaning →</span></a>
+      <a class="dir-card" href="#itineraries"><span class="dir-no">03 / EXPERIENCE</span><div><h3>Itinerary Planning</h3><p>Visitor itineraries, local experiences and settling in.</p></div><span class="dir-link">Plan your experience →</span></a>
+      <a class="dir-card" href="#management"><span class="dir-no">04 / LIFESTYLE</span><div><h3>Private Lifestyle & Operations</h3><p>Hosting, household coordination and personal arrangements.</p></div><span class="dir-link">See how we can help →</span></a>
+    </div>
+  </section>
+
+  <section class="content-section" id="about">
+    <div class="inner split">
+      <div class="side-label">01 / About us</div>
+      <div class="copy">
+        <div class="kicker">Care, organised differently</div>
+        <h2>Good service begins with how the work is organised.</h2>
+        <p>Culture Concierge Services is a Lesotho-based personal property, hospitality and lifestyle support service. We work with homeowners, diplomats, expatriates, visitors and hosts who value reliable assistance, local knowledge and thoughtful coordination.</p>
+        <p>We are guided by the operating principles of ●●●UNINTERRUPTED, our institutional parent. Culture Concierge has its own service identity and day-to-day function, focused on personal property, household care, hospitality and cultural experiences.</p>
+        <h3>Women’s economic participation is part of our operating model.</h3>
+        <p>Approximately 90% of our service roster is made up of women. We bring together capable, educated and service-oriented women and create opportunities for their skills to translate into meaningful work, income and professional experience. We believe reducing economic disparities requires practical access to opportunity, recognition of competence and fair participation in the economy. Quality service and economic participation belong in the same model.</p>
+        <div class="principles">
+          <div class="principle"><strong>Professionalism</strong><span>Respect for the client, the property and the work.</span></div>
+          <div class="principle"><strong>Discretion</strong><span>Confidentiality and good judgement in private spaces.</span></div>
+          <div class="principle"><strong>Coordination</strong><span>People, schedules and services brought together.</span></div>
+          <div class="principle"><strong>Accountability</strong><span>Clear scope, communication and follow-through.</span></div>
+        </div>
+        <div class="deposit">
+          <h3>Why we require a 50% booking deposit</h3>
+          <p>A confirmed booking activates staff allocation, scheduling, transport arrangements and preparation. The 50% deposit secures that mobilisation and allows us to commit our team responsibly. It recognises that professional service begins before anyone arrives at the property. Bookings are confirmed once the deposit has been received; the remaining payment terms are set out in the individual quotation or agreement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="cleaning">
+    <div class="inner split">
+      <div class="side-label">02 / Cleaning services</div>
+      <div class="copy">
+        <div class="kicker">Cleaning & property care</div><h2>A well-kept home changes how you experience your day.</h2>
+        <p>Our signature cleaning service is discreet, thorough and tailored to each property. We care for private homes, executive residences, holiday accommodation and guest spaces, with attention to finishes, fittings and furnishings.</p>
+        <div class="service-list">
+          <div class="service-item"><h4>Deep & Standard Cleaning</h4><p>Bedrooms, living spaces, kitchens, bathrooms, cupboards, appliances, fixtures and accessible areas.</p></div>
+          <div class="service-item"><h4>Floors, Glass & Finishes</h4><p>Window and glass care, floor cleaning and polishing, and careful treatment of tiled and laminated surfaces.</p></div>
+          <div class="service-item"><h4>Laundry & Presentation</h4><p>Laundry, ironing, wardrobe organisation, linen changes, bed-making and guest-room preparation.</p></div>
+          <div class="service-item"><h4>Seasonal & Guest Cleaning</h4><p>Pre-arrival preparation, festive hosting cleans, post-guest resets and move-in or move-out cleaning.</p></div>
+        </div>
+        <p>Before work begins, we agree on the scope and identify any delicate materials, special finishes or property considerations. Where we notice a maintenance issue, we report it rather than making assumptions or attempting unauthorised repairs.</p>
+        <a class="btn primary" href="https://wa.me/26663282408?text=Hello%20Culture%20Concierge%2C%20I%20would%20like%20to%20enquire%20about%20cleaning%20and%20property%20care.">Request a cleaning quotation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="itineraries">
+    <div class="inner split">
+      <div class="side-label">03 / Itinerary planning</div>
+      <div class="copy">
+        <div class="kicker">Visitor itineraries & cultural services</div><h2>Arrive as a guest. Experience the place with confidence.</h2>
+        <p>We help visitors, expatriates and newcomers navigate Lesotho through personalised planning, practical guidance and coordinated arrangements. We plan around your interests, budget, available time and preferred pace—not a standard package.</p>
+        <div class="service-list">
+          <div class="service-item"><h4>Custom Itineraries</h4><p>Weekend escapes, family holidays, outdoor adventures, heritage visits, food, music and multi-stop journeys.</p></div>
+          <div class="service-item"><h4>Entertainment & Event Mapping</h4><p>Festivals, seasonal events, live music, restaurants, social events and activities matched to your interests.</p></div>
+          <div class="service-item"><h4>Travel & Transport</h4><p>Airport transfers, private drivers, car rental coordination and transport between destinations.</p></div>
+          <div class="service-item"><h4>Seasonal Planning</h4><p>Weather-aware scheduling, event research, booking considerations and practical alternatives.</p></div>
+          <div class="service-item"><h4>Everyday Essentials & Navigation</h4><p>Guidance on shopping, banking, currency exchange, local transport and useful services.</p></div>
+          <div class="service-item"><h4>Language & Institutional Orientation</h4><p>Practical Sesotho support, everyday etiquette and orientation to relevant local institutions and services.</p></div>
+          <div class="service-item"><h4>Local Cuisine & Cooking</h4><p>Hands-on cooking sessions and introductions to local dishes, ingredients and food traditions.</p></div>
+          <div class="service-item"><h4>Places, People & Activities</h4><p>Local places and experiences, with opportunities to discover communities and meet like-minded people.</p></div>
+        </div>
+        <a class="btn primary" href="https://wa.me/26663282408?text=Hello%20Culture%20Concierge%2C%20I%20would%20like%20help%20planning%20a%20visit%20to%20Lesotho.">Plan your visit</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="management">
+    <div class="inner split">
+      <div class="side-label">04 / Private lifestyle</div>
+      <div class="copy">
+        <div class="kicker">Private lifestyle & operations management</div><h2>Your household. Your commitments. One trusted point of coordination.</h2>
+        <p>We coordinate the practical arrangements behind a well-run household and a well-hosted home. From suppliers and service providers to guest communications and household projects, we help keep the moving parts organised.</p>
+        <div class="service-list">
+          <div class="service-item"><h4>Festive Hosting & Event Operations</h4><p>Party planning, food preparation coordination, invitations, RSVP and VIP lists, guest directions, entertainment and traditional arrangements.</p></div>
+          <div class="service-item"><h4>Discreet Guest & Social Management</h4><p>Invitation responses, polite regrets, guest follow-ups and sensitive communications handled on your instructions.</p></div>
+          <div class="service-item"><h4>Trades, Transport & Repairs</h4><p>Coordination of drivers, painters, maintenance teams, urgent household fixes, quotations and appointments.</p></div>
+          <div class="service-item"><h4>Household & Property Operations</h4><p>Household schedules, service visits, procurement, guest accommodation and project follow-ups.</p></div>
+          <div class="service-item"><h4>Post-Festive Reset</h4><p>Post-event cleaning, linen and laundry coordination, restocking and restoring household routines.</p></div>
+          <div class="service-item"><h4>2027 Strategic Planning Sessions</h4><p>Personal and family priorities, financial goals, time allocation, household planning and practical next steps.</p></div>
+        </div>
+        <p>We work within agreed instructions, budgets and approval limits. Supplier commitments and payments remain subject to the client's authorisation.</p>
+        <a class="btn primary" href="https://wa.me/26663282408?text=Hello%20Culture%20Concierge%2C%20I%20would%20like%20to%20discuss%20private%20lifestyle%20and%20household%20operations%20support.">Arrange a consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div><div class="eyebrow">Culture Concierge Services · Lesotho</div><h2>More time for what matters.</h2><p>Tell us what you need help with. We will discuss the requirements and recommend a suitable service arrangement.</p><p><strong>WhatsApp / Calls:</strong> +266 6328 2408<br><strong>Email:</strong> thefirsttakels@gmail.com</p></div>
+      <a class="btn" href="https://wa.me/26663282408">Contact us on WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <span>© Culture Concierge Services · Lesotho</span>
+    <span class="parent">AN INSTITUTIONAL SERVICE OF ●●●UNINTERRUPTED</span>
+    <span>Relax. Explore. Let us handle the rest.</span>
+  </div>
+</footer>
+<script>
+  const toggle=document.querySelector('.menu-toggle');
+  const nav=document.querySelector('#mainnav');
+  toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+  const sections=[...document.querySelectorAll('main section[id]')];
+  const links=[...nav.querySelectorAll('a[href^="#"]')];
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});
+  sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
